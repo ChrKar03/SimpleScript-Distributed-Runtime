@@ -1,0 +1,13 @@
+#SIMPLESCRIPT
+
+SET $tid $argv1
+
+#L1 PRN "receiving from " $tid
+
+RCV $tid $msg
+
+PRN "received " $msg
+
+BRA #L1
+
+RET

@@ -1,0 +1,15 @@
+#SIMPLESCRIPT
+
+SET $tid $argv1
+SET $cnt $argv2
+SET $msg $argv3
+SET $time $argv4
+
+#L1 PRN "sleeping for " $time " seconds"
+SLP $time
+PRN "sending " $msg " to " $tid
+SND $tid $msg
+
+BRA #L1
+
+RET
